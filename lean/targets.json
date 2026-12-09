@@ -24,6 +24,30 @@
           "value": "该判据刻画了一个 z-理想与有限个主理想相交后，何时能通过 z-闭包恢复原理想。只需比较各生成元的零点集与原理想的公共零点集。"
         }
       },
+      "review": {
+        "boundary_cases": "For k = 0 the principal intersection is the whole ring and the union of zeros is empty. The properness premise rules out an empty prime presentation. Constants and repeated factors are included, and K(Q) may be empty.",
+        "correspondence": {
+          "conclusion": "For I equal to Q intersected with all the singleton spans, its z-closure equals Q if and only if the union of the generator zero sets is contained in K(Q).",
+          "correspondence": "Finite indexed infima give the two intersections, the existential closure predicate gives the paper's I_z, and the universal common-zero predicate gives K(Q). The Lean iff has the same equality and inclusion in each direction as the frozen manuscript.",
+          "definitions": "The target uses continuous real-valued maps with pointwise ring operations, pointwise zeros, the upward zero-set membership rule, the witness definition of z-closure, and intersection of the zero sets of all members of Q.",
+          "hypotheses": "X is Tychonoff, n is positive, and Q is a proper n-absorbing z-ideal given as a finite intersection of primes. The finite family of principal generators is arbitrary and the space need not be first-countable.",
+          "reviewer": "site-review-oC_IjVIzC9CL-GmmqOvuGMuBExRHs97gHHvgmnI4JcU",
+          "scope": "Problem 6.3 uses the same closure equality and expressly asks to dispense with first-countability. The shared criterion answers both numbered questions. Problem 6.1 asks about existence of a representation, and the closing paragraph of §5.4 raises absorption of P intersected with a principal ideal.",
+          "source_statement": "Ali Akbar Estaji, arXiv:2611.26977v1, §6, Problems 6.2 and 6.3, printed and PDF p. 10. The positive order, absorption definition, Tychonoff convention and zero-set definitions appear in §§1–3, pp. 1–3."
+        },
+        "dependencies": "The source definitions are in §§1–2, with finite prime presentations in Theorem 3.4. The frozen Lean target uses Mathlib continuous maps, ideals, complete lattices and finite products. The proof candidate uses the pinned TrureTuring equivalence.",
+        "domains": "Arbitrary Tychonoff X, continuous real-valued maps on X, every positive natural absorption order, every finite prime presentation of Q, and every finite family of continuous real generators.",
+        "evidence": {
+          "audit_sha256": "29d84e21d25ffeb89683fb32b2c79d3b20dcfb9d6721296166de25117578cf75",
+          "owner_pull_request": 1,
+          "proposal_sha256": "08d25a79540be100d9d0f5d8edea98916724d950781afaa4af49e7f4d087b200"
+        },
+        "nonvacuity": "In a two-point discrete space a point evaluation kernel is a proper prime z-ideal at every positive absorption order, and a single generator may vanish exactly at either point. The two choices realize the true and false cases of the right-hand side.",
+        "preparer": "site-publication-e4f8c8c120c0a8e56e11bac6bddbbb06143ed7d0",
+        "reviewer": "site-review-oC_IjVIzC9CL-GmmqOvuGMuBExRHs97gHHvgmnI4JcU",
+        "source_sha256": "4fd39cbe6ab8798131cd533650cd3cdf2e59e4581d35db5495eda8f4035048fb",
+        "target_digest": "bac558cdcf6e9fc3b948dcd9da130bec291f0d75b312e28fdeacc0f287120664"
+      },
       "source": {
         "authors": [
           "Ali Akbar Estaji"
@@ -34,7 +58,7 @@
         "revision": "e4f8c8c120c0a8e56e11bac6bddbbb06143ed7d0",
         "sha256": "4fd39cbe6ab8798131cd533650cd3cdf2e59e4581d35db5495eda8f4035048fb"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "bac558cdcf6e9fc3b948dcd9da130bec291f0d75b312e28fdeacc0f287120664"
     }
   }
